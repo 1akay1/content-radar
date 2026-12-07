@@ -194,5 +194,19 @@
       }
     },
     "follower_gesamt": 143
+  },
+  {
+    "datum": "2026-12-07",
+    "accounts": {
+      "akay_sn": {
+        "follower": 107,
+        "beitraege": 30
+      },
+      "ayborn.media": {
+        "follower": 37,
+        "beitraege": 14
+      }
+    },
+    "follower_gesamt": 144
   }
 ]
